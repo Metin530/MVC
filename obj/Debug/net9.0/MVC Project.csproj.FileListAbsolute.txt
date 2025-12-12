@@ -1,0 +1,30 @@
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\appsettings.json
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\MVC Project.staticwebassets.endpoints.json
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\MVC Project.exe
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\MVC Project.deps.json
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\MVC Project.runtimeconfig.json
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\MVC Project.dll
+C:\Users\METIN\source\repos\MVC Project\bin\Debug\net9.0\MVC Project.pdb
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.AssemblyInfoInputs.cache
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.AssemblyInfo.cs
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.csproj.CoreCompileInputs.cache
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.RazorAssemblyInfo.cache
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.RazorAssemblyInfo.cs
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\scopedcss\bundle\MVC Project.styles.css
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.dll
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\refint\MVC Project.dll
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.pdb
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\MVC Project.genruntimeconfig.cache
+C:\Users\METIN\source\repos\MVC Project\obj\Debug\net9.0\ref\MVC Project.dll
